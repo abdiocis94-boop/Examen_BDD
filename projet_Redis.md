@@ -137,14 +137,14 @@ OK
 # Vérification de session
 > GET session:abc123
 "1001"
+#créer un hash 
+HSET user:1001 name "Alice" age "30" email "alice@test.com"
 # Récupération des infos utilisateur
 > HGETALL user:1001
 1) "name"
-2) "Baba"
+2) "Alice"
 3) "email"
-4) "bab@email.com"
-5) "created_at"
-6) "2026-07-15"
+4) "alice@test.com"
 -Gestion du panier d'achat
 # Ajout au panier
 > HSET cart:1001 product:2001 "2"
