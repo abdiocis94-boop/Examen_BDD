@@ -51,6 +51,7 @@ ZADD sales:ranking 150 "product:2001" 89 "product:2002"
 XADD orders:stream * user_id "1001" product_id "2001" quantity "2"
 # Cache de pages (Strings avec TTL)
 SET page:homepage "<html>...</html>" EX 300
+
 Partie 3 — Modèle de cohérence   
 Niveaux de cohérence offerts, le support transactionnel
 -Redis propose un mécanisme de transactions via les commandes MULTI et EXEC:
